@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>artiTrackz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <main class="main-content">
+        <div class="welcome-container">
+            <h1>HELLO WELCOME TO artiTrackz!</h1>
+            <p>WHERE WE TRACK CS2 SKIN PRICES WITH API</p>
+        </div>
+
+        <div class="search-box">
+            <div class="search-wrapper">
+                <input type="text" placeholder="Search CS2 skins..." id="skin-search" autocomplete="off">
+                <button id="search-btn">Search</button>
+            </div>
+            <div id="search-dropdown" class="dropdown-menu"></div>
+        </div>
+
+        <div id="search-result-container"></div>
+
+        <div id="results-display-box" class="empty-state">
+            <div id="results-content">
+                <span class="placeholder-question">?</span>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
